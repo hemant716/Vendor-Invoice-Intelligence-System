@@ -32,3 +32,4 @@ myenv/
 .streamlit/
 # Local database
 Data/inventory.db
+Data/inventory.db
