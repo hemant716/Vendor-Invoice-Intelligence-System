@@ -1,0 +1,15 @@
+# Database
+*.db
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+myenv/
+
+# Models
+*.pkl
+
+# Streamlit
+.streamlit/
