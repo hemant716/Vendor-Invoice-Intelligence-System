@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Database
 *.db
 
@@ -12,4 +13,20 @@ myenv/
 *.pkl
 
 # Streamlit
+=======
+# Database
+*.db
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+myenv/
+
+# Models
+*.pkl
+
+# Streamlit
+>>>>>>> d535b82e6aac43de4f2746016be333ed4337fb2c
 .streamlit/
