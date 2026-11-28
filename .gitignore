@@ -30,3 +30,5 @@ myenv/
 # Streamlit
 >>>>>>> d535b82e6aac43de4f2746016be333ed4337fb2c
 .streamlit/
+# Local database
+Data/inventory.db
